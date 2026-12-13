@@ -1,0 +1,7 @@
+# Версии не закреплены: код запускался в окружениях Google Colab и Kaggle (Python 3.10+, GPU NVIDIA T4)
+torch
+transformers
+sentencepiece
+accelerate
+pandas
+numpy

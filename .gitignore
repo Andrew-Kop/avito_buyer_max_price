@@ -1,0 +1,8 @@
+*.csv
+*.pkl
+*.pt
+*.safetensors
+final/
+__pycache__/
+.ipynb_checkpoints/
+.virtual_documents/
